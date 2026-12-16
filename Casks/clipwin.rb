@@ -1,6 +1,6 @@
 cask "clipwin" do
-  version "1.0.0"
-  sha256 "1dc85568fd975f85dbd51efe8032dff882ea8536dd4b0c370629b328c86eb6b0"
+  version "1.1.0"
+  sha256 "96aa4674a0544e453dc25efc0eeafbf1c366ef12d76a9ebd537b5b2996d8beba"
 
   url "https://github.com/kira221100/clipwin/releases/download/v#{version}/ClipWin-#{version}-universal.zip"
   name "ClipWin"
