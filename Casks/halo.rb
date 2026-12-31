@@ -2,10 +2,10 @@ cask "halo" do
   version "1.0.0"
   sha256 "ee4650d9ff1b8c5cfc282663a5f31ac73fc4ceb3c0b7f76dfb500d830cc97828"
 
-  url "https://github.com/kira221100/halo/releases/download/v#{version}/Halo-#{version}-universal.zip"
+  url "https://github.com/kira221100/halo-releases/releases/download/v#{version}/Halo-#{version}-universal.zip"
   name "Halo"
   desc "Native macOS Liquid Glass radial file & text action ring"
-  homepage "https://github.com/kira221100/halo"
+  homepage "https://github.com/kira221100/halo-releases"
 
   depends_on macos: ">= :sonoma"
 
